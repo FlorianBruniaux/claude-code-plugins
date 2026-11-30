@@ -1,0 +1,129 @@
+CHANGELOG.md
+  s_2e5b0a77711965::t_03da94fe5ac9ed 7-11
+plugins/ai-methodology/.claude-plugin/plugin.json
+  s_2e5b0a77711965::t_ec6053e538bd5d 4
+plugins/ai-methodology/skills/audit-codebase/SKILL.md
+  s_2e5b0a77711965::t_359ace1c3ce399 27-28,33,37,94-105,107,111-112,115,118,127-128,206-219,231-232,292-293
+plugins/ai-methodology/skills/autoresearch/SKILL.md
+  s_2e5b0a77711965::t_3c44d52dd872e3 13,91,104-117,140,149-153,164,167-179,194-196,201-202,289,292
+plugins/ai-methodology/skills/eval-agents/SKILL.md
+  s_2e5b0a77711965::t_823871c58d8870 260
+plugins/ai-methodology/skills/eval-hooks/SKILL.md
+  s_2e5b0a77711965::t_0e1ba9d26e8f8b 6,34,239,335-336,349-351,353
+plugins/ai-methodology/skills/pdf-generator/SKILL.md
+  s_2e5b0a77711965::t_dedd0e4a11da74 178,398
+plugins/ai-methodology/skills/rtk-optimizer/SKILL.md
+  s_2e5b0a77711965::t_22641c2231a086 5
+plugins/ai-methodology/skills/scaffold/SKILL.md
+  s_2e5b0a77711965::t_5e0579acd1ed7f 32-33,41
+plugins/ai-methodology/skills/skill-creator/scripts/package_skill.py
+  s_2e5b0a77711965::t_aa2365493af674 86-88,134
+plugins/ai-methodology/skills/talk-pipeline/SKILL.md
+  s_2e5b0a77711965::t_655d5a76a2445c 49-51,62-70
+plugins/ai-methodology/skills/talk-stage2-research/SKILL.md
+  s_2e5b0a77711965::t_1227f568227b69 46,49,62
+plugins/code-quality/.claude-plugin/plugin.json
+  s_2e5b0a77711965::t_cfdd9cc82953d8 4
+plugins/code-quality/agents/output-evaluator.md
+  s_2e5b0a77711965::t_b990fdc30f1d3c 3
+plugins/code-quality/agents/refactoring-specialist.md
+  s_2e5b0a77711965::t_8ddb3a6b9017bd 3
+plugins/code-quality/agents/test-writer.md
+  s_2e5b0a77711965::t_f13cbc995d8a46 3,109-117
+plugins/code-quality/skills/ast-grep-patterns/SKILL.md
+  s_2e5b0a77711965::t_9c457a43f4cc82 89,92-93
+plugins/code-quality/skills/audit-codebase/SKILL.md
+  s_2e5b0a77711965::t_42926beb75ddf7 27-28,33,37,94-105,107,111-112,115,118,127-128,206-219,231-232,292-293
+plugins/code-quality/skills/design-patterns/SKILL.md
+  s_2e5b0a77711965::t_5aa2db268eb46b 434
+plugins/code-quality/skills/design-patterns/checklists/pattern-evaluation.md
+  s_2e5b0a77711965::t_721ab3862556b1 20,435,470
+plugins/code-quality/skills/eval-skills/SKILL.md
+  s_2e5b0a77711965::t_5c513be975806c 53-54,110-112,114-118,120-122,164,179
+plugins/code-quality/skills/smart-explore/SKILL.md
+  s_2e5b0a77711965::t_46436bfe3a0a58 3,5,106,108,114,128-129,140,479
+plugins/code-quality/skills/sonarqube/SKILL.md
+  s_2e5b0a77711965::t_e55cd995b4696e 47-49,63-65,70-71,74-75,92-96,255-256
+plugins/devops-pipeline/.claude-plugin/plugin.json
+  s_2e5b0a77711965::t_e428196e8bc73c 4
+plugins/devops-pipeline/skills/ci-all/SKILL.md
+  s_2e5b0a77711965::t_e2b4d6b4a91329 24,26,48-55,61-62,69,75-77,79-83,88-89,93,108,163
+plugins/devops-pipeline/skills/ci-pipeline/SKILL.md
+  s_2e5b0a77711965::t_cdc17b4750b099 37-41,46-47
+plugins/devops-pipeline/skills/git-worktree-clean/SKILL.md
+  s_2e5b0a77711965::t_28d257d197656b 33,35-37,41-42,51-52,58-68,76-82,86-87,90-91,93-95,101-102,110-112,123-128,131-136,138,144-146,151-156,158-163,165-170,174-183,185-187,193-194,200,203-205,209-216,218-237,240-243,298-299,302-303,309,325
+plugins/devops-pipeline/skills/git-worktree-remove/SKILL.md
+  s_2e5b0a77711965::t_dbf74a764660e1 32-53,60-67,73-77,83,87-88,93-99,101,113-114,116-118,120,123-127,130,134-160,211,233,249
+plugins/devops-pipeline/skills/git-worktree-status/SKILL.md
+  s_2e5b0a77711965::t_bb6e18da136184 42-43,46,48-51,54-55,57-58,68,70-71,80-81,150,153-154,162,174
+plugins/devops-pipeline/skills/git-worktree/SKILL.md
+  s_2e5b0a77711965::t_049a8c9b5bc207 39,101-103,115-120,162,165-166,172-173,184,227,285
+plugins/devops-pipeline/skills/land-and-deploy/SKILL.md
+  s_2e5b0a77711965::t_e9c85dfe494368 3,13,15,25-28,31-44,47,57,60,75,108-119,125-126,166,169-170,179,184,192,216-217,219-224,234-235,321-322,324-336,338-339,391,404
+plugins/devops-pipeline/skills/sandbox-status/SKILL.md
+  s_2e5b0a77711965::t_fb8f005eae5f7c 75,81-85,90,94,106
+plugins/devops-pipeline/skills/ship/SKILL.md
+  s_2e5b0a77711965::t_90a925c802dd2d 28-32,34-35,37-49,52-53,55-60
+plugins/pr-workflow/.claude-plugin/plugin.json
+  s_2e5b0a77711965::t_d685dfb63452d9 4
+plugins/pr-workflow/skills/issue-triage/SKILL.md
+  s_2e5b0a77711965::t_88a812e81e35a5 5,229-230,232-240,285-292,298-300,306,347,393-394,399,404-405
+plugins/pr-workflow/skills/plan-pipeline-execute/SKILL.md
+  s_2e5b0a77711965::t_833350d72214d0 3,9,11,54,58-60,77-78,148-158,160,167-168,184-185,243-244,262
+plugins/pr-workflow/skills/pr-triage/SKILL.md
+  s_2e5b0a77711965::t_8329866c099ee3 5,66,173-174,176-184,232-239,244-246,252,322,325,372,391-392,394,421
+plugins/pr-workflow/skills/pr-triage/references/worktree-setup.md
+  s_2e5b0a77711965::t_f91b537b124def 7-9,79-90,96-107,109,123,128-130,133-137,141-142,144-146,150-162,173,175,177,180,191,195-196,198-199,203,207-216,218-224,230-231,241-244,246-250,253-258,263,267-268
+plugins/pr-workflow/skills/review-pr/SKILL.md
+  s_2e5b0a77711965::t_e97a499f1836b4 15-22,114-115,118,121,126,134,235,247-250,252,264,272,274
+plugins/release-automation/.claude-plugin/plugin.json
+  s_2e5b0a77711965::t_181d6dcfea0511 4
+plugins/release-automation/skills/release-notes-generator/SKILL.md
+  s_2e5b0a77711965::t_28f2daacf86914 165,176-177,180-181
+plugins/security-suite/.claude-plugin/plugin.json
+  s_2e5b0a77711965::t_1cde51dd339f5b 4
+plugins/security-suite/agents/security-auditor.md
+  s_2e5b0a77711965::t_1893bfb8c0665a 3
+plugins/security-suite/skills/cyber-defense-team/SKILL.md
+  s_2e5b0a77711965::t_c5155e87f5fde6 57,67-68
+plugins/security-suite/skills/eval-rules/SKILL.md
+  s_2e5b0a77711965::t_352d61d44445bb 114,126-132,137-138,152-153,155
+plugins/security-suite/skills/sandbox-status/SKILL.md
+  s_2e5b0a77711965::t_945a84d860f5b5 75,81-85,90,94,106
+plugins/security-suite/skills/security-audit/SKILL.md
+  s_2e5b0a77711965::t_ece7145a5c5f22 55-57,62-63,67,70,91-94,96-98,101,150-161,163,166-167,170,173,178-179
+plugins/security-suite/skills/security-check/SKILL.md
+  s_2e5b0a77711965::t_2ef48cf7899644 26-27,32,34-51,54-55,128-129,132,167-172,181-182,186,189,235
+plugins/security-suite/skills/security-checklist/SKILL.md
+  s_2e5b0a77711965::t_6b60dcc29b14e4 73
+plugins/session-summary/.claude-plugin/plugin.json
+  s_2e5b0a77711965::t_0ffec2edecd82c 4
+plugins/session-summary/hooks/hooks.json
+  s_2e5b0a77711965::t_0b4562aff19850 10
+plugins/session-tools/.claude-plugin/plugin.json
+  s_2e5b0a77711965::t_1892eca91fb6cb 4
+plugins/session-tools/config/mcp.json
+  s_2e5b0a77711965::t_cf565cb7318e30 10,15,20
+plugins/session-tools/config/settings.json
+  s_2e5b0a77711965::t_279b8c8da6e89d 9-11,22-23
+plugins/session-tools/skills/autoresearch/SKILL.md
+  s_2e5b0a77711965::t_bdce481e0b963d 13,91,104-117,140,149-153,164,167-179,194-196,201-202,289,292
+plugins/session-tools/skills/token-audit/SKILL.md
+  s_2e5b0a77711965::t_42eada69e4a386 57-65,67,71,75-76,82,182-184
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7d593a5753d381bd03217e2312c20440ba53d1a3",
+  "prompts": {},
+  "sessions": {
+    "s_2e5b0a77711965": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "47c2de02-b08c-4cc2-b6e4-f2807bc478f3",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Florian BRUNIAUX <florian@bruniaux.com>"
+    }
+  }
+}
